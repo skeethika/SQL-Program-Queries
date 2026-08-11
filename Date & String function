@@ -1,0 +1,58 @@
+--Date function
+
+--1.Current date
+select current_date;
+
+--2.Now
+select now();
+
+--3.Extract
+select extract (year from current_date);
+
+select extract (month from current_date);
+
+--4.Date_trunc
+select date_trunc('month',now());
+
+--5.Age
+select age ('2026-08-08','2002-04-20');
+
+--6.To_date
+select to_date ('04-04-2026','DD-MM-YYYY');
+
+--7.To time stamp
+select to_timestamp('2026-04-04 17 26','YYYY-MM-DD HH24 MI');
+
+--8.Add days
+select date '2026-05-18'+26;
+
+--9.Subtract days
+select date '2026-04-18'-date '2026-04-01';
+
+--String functions
+
+--1.Length 
+select length('keerthika');
+
+--2.upper
+select upper('keerthika');
+
+--3.lower
+select lower('KEERTHI');
+
+--4.Concat
+select concat ('HELLO',' ','WORLD');
+
+--5.Position
+select position ('SQL'IN 'PostgreSQL');
+
+--6.Replace
+select replace ('2026-04-04','-','/');
+
+--7 Trim
+select trim('   helloworld  ');
+
+--8.Left /right
+
+select left('postgreSQL',4);
+select right('PostgreSQL',5);
